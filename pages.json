@@ -1,0 +1,233 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/home/home",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/lawyer/lawyer",
+			"style": {
+				"navigationBarTitleText": "律师"
+			}
+		},
+		{
+			"path": "pages/consult/consult",
+			"style": {
+				"navigationBarTitleText": "科普"
+			}
+		},
+		{
+			"path": "pages/mine/mine",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/essay/essay",
+			"style": {
+				"navigationBarTitleText": "科普知识"
+			}
+		},
+		{
+			"path": "pages/essay/essay-info",
+			"style": {
+				"navigationBarTitleText": "科普知识"
+			}
+		},
+		{
+			"path": "pages/consult/public",
+			"style": {
+				"navigationBarTitleText": "我要提问"
+			}
+		},
+		{
+			"path": "pages/course/course",
+			"style": {
+				"navigationBarTitleText": "新手入门指南"
+			}
+		},
+		{
+			"path": "pages/account-setting/account-setting",
+			"style": {
+				"navigationBarTitleText": "账号设置"
+			}
+		},
+		{
+			"path": "pages/feedback/feedback",
+			"style": {
+				"navigationBarTitleText": "意见反馈"
+			}
+		},
+		{
+			"path": "pages/calculator/calculator",
+			"style": {
+				"navigationBarTitleText": "债务计算器"
+			}
+		},
+		{
+			"path": "pages/lawyer/lawyer-info",
+			"style": {
+				"navigationBarTitleText": "律师主页"
+			}
+		},
+		{
+			"path": "pages/lawyer/appointment",
+			"style": {
+				"navigationBarTitleText": "预约咨询"
+			}
+		},
+		{
+			"path": "pages/lawyer/result",
+			"style": {
+				"navigationBarTitleText": "预约成功"
+			}
+		},
+		{
+			"path": "pages/mine/subscription",
+			"style": {
+				"navigationBarTitleText": "关注律师"
+			}
+		},
+		{
+			"path": "pages/mine/consult-eval",
+			"style": {
+				"navigationBarTitleText": "回答评价"
+			}
+		},
+		{
+			"path": "pages/mine/consult-answer",
+			"style": {
+				"navigationBarTitleText": "我的提问"
+			}
+		},
+		{
+			"path": "pages/consult/consult-detail",
+			"style": {
+				"navigationBarTitleText": "提问详情"
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationStyle": "custom" // 仅当前页面隐藏导航栏
+			}
+		},
+		{
+			"path": "pages/guide/guide",
+			"style": {
+				"navigationStyle": "custom" // 仅当前页面隐藏导航栏
+			}
+		},
+		{
+			"path": "pages/activity/debt",
+			"style": {
+				"navigationBarTitleText": "债务协商"
+			}
+		},
+		{
+			"path": "pages/activity/economics",
+			"style": {
+				"navigationBarTitleText": "经济协商"
+			}
+		},
+		{
+			"path": "pages/activity/labor",
+			"style": {
+				"navigationBarTitleText": "劳动协商"
+			}
+		},
+		{
+			"path": "pages/mine/fav",
+			"style": {
+				"navigationBarTitleText": "我的收藏"
+			}
+		},
+		{
+			"path": "pages/mine/eval",
+			"style": {
+				"navigationBarTitleText": "回答评价"
+			}
+		},
+		{
+			"path": "pages/mine/appointment",
+			"style": {
+				"navigationBarTitleText": "预约列表"
+			}
+		},
+		{
+			"path": "pages/app-info/privacy-policy",
+			"style": {
+				"navigationBarTitleText": "隐私政策"
+			}
+		},
+		{
+			"path" : "pages/app-info/user-agreement",
+			"style" : 
+			{
+				"navigationBarTitleText" : "用户协议"
+			}
+		},
+		{
+			"path" : "pages/essay/search",
+			"style" : 
+			{
+				"navigationBarTitleText" : "文章"
+			}
+		}
+
+
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#9FA9BB", // 未选中文字颜色
+		"selectedColor": "#4E79ED", // 选中文字颜色
+		"backgroundColor": "#FFFFFF", // 背景色
+		"borderStyle": "black", // 边框颜色，仅支持black/white
+		"height": "50px", // TabBar高度
+		"midButton": {
+			"iconPath": "static/icons/public-on.png",
+			"iconWidth": "46px",
+			"width": "55px",
+			"height": "60px"
+		},
+		"list": [{
+				"pagePath": "pages/home/home", // 页面路径
+				"text": "首页", // 文字
+				"iconPath": "static/icons/home-off.png", // 未选中图标
+				"selectedIconPath": "static/icons/home-on.png" // 选中图标
+			},
+			{
+				"pagePath": "pages/lawyer/lawyer",
+				"text": "律师",
+				"iconPath": "static/icons/lawyer-off.png",
+				"selectedIconPath": "static/icons/lawyer-on.png"
+			},
+			// {
+			// 	"pagePath": "pages/public/public",
+			// 	"text": "",
+			// 	"iconPath": "static/icons/public-on.png",
+			// 	"selectedIconPath": "static/icons/public-on.png"
+			// },
+			{
+				"pagePath": "pages/consult/consult",
+				"text": "科普",
+				"iconPath": "static/icons/consult-off.png",
+				"selectedIconPath": "static/icons/consult-on.png"
+			},
+			{
+				"pagePath": "pages/mine/mine",
+				"text": "我的",
+				"iconPath": "static/icons/mine-off.png",
+				"selectedIconPath": "static/icons/mine-on.png"
+			}
+		]
+	},
+	"uniIdRouter": {}
+}
